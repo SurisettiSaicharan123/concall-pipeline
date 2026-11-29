@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concall Pipeline</title>
+<style>
+:root{--bg:#fff;--fg:#111;--mut:#667;--line:#e3e6ea;--acc:#12a05c;--card:#f6f8f7;--bad:#c0392b}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1412;--fg:#e8ece9;--mut:#8a9a92;--line:#25302b;--card:#161d1a}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header{display:flex;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0}#live{font-size:12px;color:var(--mut)}#live.on::before{content:"● ";color:var(--acc)}
+main{display:grid;grid-template-columns:320px 1fr;height:calc(100vh - 47px)}
+aside{border-right:1px solid var(--line);overflow:auto}aside input{width:calc(100% - 20px);margin:10px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}
+.row{padding:9px 14px;border-bottom:1px solid var(--line);cursor:pointer}.row:hover,.row.sel{background:var(--card)}
+.row b{display:block}.row small{color:var(--mut)}
+.badge{font-size:11px;padding:1px 7px;border-radius:9px;background:var(--card);border:1px solid var(--line);margin-left:6px}
+.badge.done{color:var(--acc)}.badge.failed{color:var(--bad)}
+section{overflow:auto;padding:18px 26px}h2{font-size:15px;margin:22px 0 6px;border-bottom:2px solid var(--acc);padding-bottom:3px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ev{color:var(--mut);font-size:12px;margin-top:3px}.err{color:var(--bad)}
+#toast{position:fixed;right:16px;bottom:16px;background:var(--acc);color:#fff;padding:10px 14px;border-radius:8px;display:none}
+a{color:var(--acc)}
+</style></head><body>
+<header><h1>Concall Pipeline</h1><span id="live">connecting…</span></header>
+<main><aside><input id="q" placeholder="Filter companies…"><div id="list"></div></aside><section id="detail"><p style="color:var(--mut)">Select a filing, or wait for a new one to land.</p></section></main>
+<div id="toast"></div>
+<script>
+let filings=[],sel=null;
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function load(){filings=await (await fetch("/api/filings")).json();render()}
+function render(){const f=$("#q").value.toLowerCase();
+ $("#list").innerHTML=filings.filter(x=>(x.company+x.nse_symbol+x.scrip_code).toLowerCase().includes(f)).map(x=>
+ `<div class="row ${x.id===sel?"sel":""}" onclick="open_(${x.id})"><b>${esc(x.company)}<span class="badge ${x.status}">${x.status}</span></b>
+ <small>${esc(x.quarter||"—")} · ${esc(x.call_date||x.filed_date)} · ${x.sources.map(s=>s.exchange).join("+")}</small></div>`).join("")||'<p style="padding:14px;color:var(--mut)">No filings yet. The watcher polls the exchanges continuously.</p>'}
+async function open_(id){sel=id;render();const d=await (await fetch("/api/filings/"+id)).json();show(d)}
+function list(t,items){return items&&items.length?`<h2>${t}</h2>`+items.map(i=>`<div class="card">${esc(i.text)}${i.evidence?`<div class="ev">“${esc(i.evidence)}”</div>`:""}</div>`).join(""):""}
+function show(d){const s=d.summary;let h=`<h1 style="margin:0">${esc(d.company)}</h1><div style="color:var(--mut)">${esc(d.quarter)} · ${esc(d.call_date)} · ${d.sources.map(x=>`<a href="${esc(x.url)}" target="_blank">${x.exchange} PDF</a>`).join(" · ")} · <a href="/api/filings/${d.id}/summary.md" target="_blank">Markdown</a> · <a href="/api/filings/${d.id}/transcript.txt" target="_blank">Transcript</a></div>`;
+ if(!s){h+=`<p>Status: <b>${d.status}</b></p>${d.error?`<p class="err">${esc(d.error)}</p>`:""}${d.status==="failed"?`<button onclick="retry(${d.id})">Retry</button>`:""}`;$("#detail").innerHTML=h;return}
+ h+=`<h2>TL;DR</h2><ul>${s.tldr.map(t=>`<li>${esc(t)}</li>`).join("")}</ul><p><b>Tone:</b> ${esc(s.tone.label)} (${s.tone.score.toFixed(1)}) — ${esc(s.tone.rationale)}</p>`;
+ h+=list("Management commentary",s.management_commentary)+list("Guidance / outlook",s.guidance);
+ if(s.segment_performance.length)h+=`<h2>Segments</h2>`+s.segment_performance.map(x=>`<div class="card"><b>${esc(x.segment)}</b> — ${esc(x.notes)}<div class="ev">“${esc(x.evidence)}”</div></div>`).join("");
+ if(s.key_metrics.length)h+=`<h2>Key numbers</h2><table><tr><th>Metric</th><th>Value</th><th>Context</th></tr>${s.key_metrics.map(m=>`<tr><td>${esc(m.metric)}</td><td>${esc(m.value)}</td><td>${esc(m.context)}</td></tr>`).join("")}</table>`;
+ if(s.notable_qa.length)h+=`<h2>Notable Q&amp;A</h2>`+s.notable_qa.map(q=>`<div class="card"><b>Q${q.asked_by?" ("+esc(q.asked_by)+")":""}:</b> ${esc(q.question)}<br><b>A:</b> ${esc(q.answer)}</div>`).join("");
+ h+=list("Risks",s.risks)+`<p class="ev">Grounding: ${s.grounding.checked||0} checked, ${s.grounding.dropped||0} dropped · ${esc(s.model)}</p>`;$("#detail").innerHTML=h}
+async function retry(id){await fetch(`/api/filings/${id}/retry`,{method:"POST"});load()}
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";setTimeout(()=>e.style.display="none",4000)}
+function connect(){const ws=new WebSocket((location.protocol==="https:"?"wss://":"ws://")+location.host+"/ws");
+ ws.onopen=()=>{$("#live").textContent="live";$("#live").className="on"};
+ ws.onclose=()=>{$("#live").textContent="reconnecting…";$("#live").className="";setTimeout(connect,2000)};
+ ws.onmessage=async e=>{const m=JSON.parse(e.data);if(m.type==="summary"){toast("New summary: "+m.data.company+" "+m.data.quarter)}
+  if(m.type==="summary"||m.type==="status"){await load();if(sel===m.id||sel===(m.data&&m.data.id))open_(sel)}}}
+$("#q").oninput=render;load();connect();
+</script></body></html>

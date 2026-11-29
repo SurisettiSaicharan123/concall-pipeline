@@ -1,0 +1,320 @@
+{
+  "id": 5,
+  "company": "Bajaj Auto Limited",
+  "scrip_code": "",
+  "nse_symbol": "BAJAJ-AUTO",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-27",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_02112026165236_Transcript_of_Earning_Conference_Call_Q2_FY27.pdf",
+  "source_urls": [
+    "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_02112026165236_Transcript_of_Earning_Conference_Call_Q2_FY27.pdf"
+  ],
+  "tldr": [
+    "Q2 FY27 delivered record corporate performance with highest-ever volumes, revenue, EBITDA, PAT, and free cash flow.",
+    "Broad-based growth was observed across domestic and export markets, ICE and EV, and both 2-wheelers and 3-wheelers.",
+    "Electric vehicle business scaled significantly, reaching INR5,500 crores for the first half and achieving margin accretion at the domestic level.",
+    "Management noted cost inflation pressures and supply chain constraints impacting shipments, while planning capacity expansions up to 7,75,000 units per month."
+  ],
+  "management_commentary": [
+    {
+      "text": "Q2 performance has built further on the record performance of Q1. It was a festival of records in Q2, 5 of them at the corporate level, highest ever volumes, revenue, EBITDA, PAT, and free cash flow.",
+      "evidence": "I'm delighted to say that the Q2 performance has built further on the record performance of Q1. It was a festival of records in Q2, 5 of them at the corporate level, highest ever volumes, revenue, EBITDA, PAT, and free cash flow.",
+      "verified": true
+    },
+    {
+      "text": "The quarter was full of milestones. Volumes exceeded 15 lakh units, revenue surpassed INR20,000 crores, EBITDA exceeded INR4,000 crores and profit after tax also crossed another INR3,000 crores.",
+      "evidence": "Volumes exceeded 15 lakh units, revenue surpassed INR20,000 crores, EBITDA exceeded INR4,000 crores and profit after tax also crossed another INR3,000 crores.",
+      "verified": true
+    },
+    {
+      "text": "Growth was broad-based across all our businesses, domestic and exports, ICE and EV, 2-wheelers and 3-wheelers, all contributing very meaningfully.",
+      "evidence": "Growth was broad-based across all our businesses, domestic and exports, ICE and EV, 2-wheelers and 3-wheelers, all contributing very meaningfully.",
+      "verified": true
+    },
+    {
+      "text": "Taken together, the impact of commodity and other input cost inflation in quarter 2 was in the whereabouts of between 3% and 3.5% of revenue.",
+      "evidence": "Taken together, the impact of commodity and other input cost inflation in quarter 2 was in the whereabouts of between 3% and 3.5% of revenue.",
+      "verified": true
+    },
+    {
+      "text": "The revenue of the EV business... close to about INR5,500 crores for the first half.",
+      "evidence": "In terms of electric revenues, the fact that I mentioned it was about 34% of domestic, it's close to about INR5,500 crores for the first half.",
+      "verified": true
+    },
+    {
+      "text": "The margin of the electric business is accretive in this quarter to the domestic business.",
+      "evidence": "we said that the margin of the electric business is accretive in this quarter to the domestic business.",
+      "verified": true
+    },
+    {
+      "text": "The overall enterprise is operating at nearly 21%. So, it's dilutive to the overall enterprise.",
+      "evidence": "The overall enterprise is operating at nearly 21%. So, it's dilutive to the overall enterprise.",
+      "verified": true
+    },
+    {
+      "text": "So, we are going to continue to do this. Maybe we will have in about 12 months from now, 1,000 Chetak Exclusive stores.",
+      "evidence": "Maybe we will have in about 12 months from now, 1,000 Chetak Exclusive stores.",
+      "verified": true
+    }
+  ],
+  "guidance": [
+    {
+      "text": "The overall capacity of 6,25,000 units per month is being expanded to about 7,75,000 units per month over the next 6 to 9 months in a phased manner.",
+      "evidence": "The overall capacity of 6,25,000 units per month is being expanded to about 7,75,000 units per month over the next 6 to 9 months in a phased manner.",
+      "verified": true
+    },
+    {
+      "text": "Therefore, the rate for the second half is expected to remain at this maximum level. which is essentially the rate at which we have exited quarter 2, which is the 16% base rate and the 2% booster, so 18% on electric vehicle revenues for the second half.",
+      "evidence": "the rate for the second half is expected to remain at this maximum level. which is essentially the rate at which we have exited quarter 2, which is the 16% base rate and the 2% booster, so 18% on electric vehicle revenues for the second half.",
+      "verified": true
+    },
+    {
+      "text": "when you look at back half of the year, at least for this year, you should assume that, that level of accrual will come through on our electric business for the back half of the year.",
+      "evidence": "when you look at back half of the year, at least for this year, you should assume that, that level of accrual will come through on our electric business for the back half of the year.",
+      "verified": true
+    },
+    {
+      "text": "increase capacity to 80,000 in the next quarter",
+      "evidence": "Hopefully will get addressed mitigated to some extent in the next quarter only when we increase the capacity to 80,000.",
+      "verified": true
+    },
+    {
+      "text": "aspiring for 750k in a quarter exports/shipments",
+      "evidence": "Having said all that, 750k in a quarter, maybe it can be 240k, 260k kind of a thing per month is what we are aspiring for.",
+      "verified": true
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Exports",
+      "notes": "Crossed highest ever volume of 7.8 lakh units in Q2, a growth of 41% YoY.",
+      "evidence": "The BU crossed its highest ever volume of 7.8 lakh units in Q2, a growth of 41% year-on-year.",
+      "verified": true
+    },
+    {
+      "segment": "Domestic 2-Wheelers",
+      "notes": "Focused on Pulsar portfolio in 125cc+ segment while protecting profitability in 100cc segment via price increases.",
+      "evidence": "Therefore, we continue to focus our product interventions on the Pulsar portfolio during the quarter and even earlier... to the exclusion of the 100cc segment, where we have made a conscious choice to protect profitability by increasing prices",
+      "verified": true
+    },
+    {
+      "segment": "Chetak / EV 2-Wheelers",
+      "notes": "Achieved milestone of 1 million scooters on the road, retail crossed 45,000 in September. EV business is now margin accretive at the corporate level.",
+      "evidence": "As we speak, Chetak achieved a milestone of 1 million scooters on the road and September was our largest month so far with retail stopping 45,000 unit levels... our EV business, which includes 3-wheelers and Chetak is now margin accretive at the corporate level.",
+      "verified": true
+    },
+    {
+      "segment": "Probiking (KTM and Triumph)",
+      "notes": "Delivered sales of 40,000 units with 31% YoY growth.",
+      "evidence": "The business continued its high-growth trajectory with 31% year-on-year growth and delivered sales of 40,000 units.",
+      "verified": true
+    },
+    {
+      "segment": "Commercial Vehicles (3-Wheelers)",
+      "notes": "Highest ever quarterly volumes in Q2 with sales of 1.62 lakh units, growing 13% YoY.",
+      "evidence": "The business delivered its highest ever quarterly volumes in Q2, achieving sales of 1.62 lakh units and growing year-on-year by 13%.",
+      "verified": true
+    },
+    {
+      "segment": "Spares",
+      "notes": "Crossed INR2,000 crores milestone for the first time with 15% YoY growth.",
+      "evidence": "Spares business crossed the INR2,000 crores milestone for the first time, delivering robust 15% year-on-year growth.",
+      "verified": true
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Volumes",
+      "value": "1.5 million mark / 15 lakh units",
+      "context": "Q2 FY27",
+      "evidence": "Volumes exceeded 15 lakh units",
+      "verified": true
+    },
+    {
+      "metric": "Revenue from operations",
+      "value": "INR20,000 crores",
+      "context": "Q2 FY27",
+      "evidence": "revenue surpassed INR20,000 crores",
+      "verified": true
+    },
+    {
+      "metric": "EBITDA",
+      "value": "INR4,172 crores",
+      "context": "Q2 FY27",
+      "evidence": "delivering INR4,172 crores, again, a new high for the company with a strong 37% year-on-year growth.",
+      "verified": true
+    },
+    {
+      "metric": "EBITDA margin",
+      "value": "20.9%",
+      "context": "Q2 FY27",
+      "evidence": "EBITDA margins held steady at 20.9%",
+      "verified": true
+    },
+    {
+      "metric": "Profit after tax (PAT)",
+      "value": "INR3,354 crores",
+      "context": "Q2 FY27",
+      "evidence": "coming in at INR3,354 crores, up 35% year-on-year.",
+      "verified": true
+    },
+    {
+      "metric": "Free cash flow",
+      "value": "nearly INR4,000 crores",
+      "context": "Q2 FY27",
+      "evidence": "we generated nearly INR4,000 crores of free cash flow during the quarter",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated revenue",
+      "value": "INR25,126 crores",
+      "context": "Q2 FY27",
+      "evidence": "consolidated revenue for the quarter came in at INR25,126 crores, a growth of 60% year-on-year",
+      "verified": true
+    },
+    {
+      "metric": "Electric vehicle revenue (First Half)",
+      "value": "close to INR5,500 crores",
+      "context": "First half of the year",
+      "evidence": "it's close to about INR5,500 crores for the first half.",
+      "verified": true
+    },
+    {
+      "metric": "Overall enterprise operating margin",
+      "value": "nearly 21%",
+      "context": "Enterprise level",
+      "evidence": "The overall enterprise is operating at nearly 21%.",
+      "verified": true
+    },
+    {
+      "metric": "Current overall capacity",
+      "value": "6,25,000 units per month",
+      "context": "Current",
+      "evidence": "The overall capacity of 6,25,000 units per month is being expanded to about 7,75,000 units per month over the next 6 to 9 months in a phased manner.",
+      "verified": true
+    },
+    {
+      "metric": "Chetak Exclusive stores count",
+      "value": "550",
+      "context": "current",
+      "evidence": "We've got 550 exclusive Chetak stores.",
+      "verified": true
+    },
+    {
+      "metric": "Current EV manufacturing capacity",
+      "value": "60,000 to 64,000 units",
+      "context": "current",
+      "evidence": "Our capacity is at about 60,000 units... So right now, 60,000 - 64,000 is what we can do from a manufacturing point of view.",
+      "verified": true
+    },
+    {
+      "metric": "EV units shipped",
+      "value": "40,000 units",
+      "context": "previous month",
+      "evidence": "And we could only ship out 40,000 units because there was a snafu with the supply chain",
+      "verified": true
+    },
+    {
+      "metric": "Target EV manufacturing capacity",
+      "value": "80,000 units",
+      "context": "next quarter",
+      "evidence": "push it up to 80,000 in the next quarter.",
+      "verified": true
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Market share disconnect in domestic market, specifically regarding VAHAN vs SIAM and new Pulsar launches.",
+      "answer": "Explanation given regarding the drag from the 100cc segment (M1, M2) where volumes dropped and Bajaj consciously chose profitability, and the phased product refresh rollout starting with 150cc+ before moving to 125cc/Classic series.",
+      "asked_by": "Gunjan Prithyani with Bank of America",
+      "evidence": "The market share story at that level gets clouded by what we call the M1, M2, which is the 100cc segment, where, like I said in the commentary, there is a significant loss of volume.",
+      "verified": true
+    },
+    {
+      "question": "Can you share the overall revenues from the EV business in this quarter with a split of 2-wheeler and 3-wheeler, and thoughts on operating income sustainability given that PLI will eventually roll off?",
+      "answer": "Dinesh Thapar noted that EV revenues for the first half were close to INR5,500 crores (accounting for about 34% of domestic). PLI is a contributor to stepped-up profitability, currently at the highest slab, and this accrual is expected for the back half of the year. Internally, platform costs and cost reductions are being worked on to mitigate the loss of PLI when it exhausts.",
+      "asked_by": "Gunjan Prithyani",
+      "evidence": "In terms of electric revenues, the fact that I mentioned it was about 34% of domestic, it's close to about INR5,500 crores for the first half.",
+      "verified": true
+    },
+    {
+      "question": "Are EV margins accretive and what can be the approximate range of margin in 2-wheeler and 3-wheelers?",
+      "answer": "Dinesh Thapar clarified that the electric business margin is accretive to the domestic business this quarter (aided by PLI at the highest rate), but dilutive to the overall enterprise operating at nearly 21%.",
+      "asked_by": "Raghunandhan N. L with Nuvama Research",
+      "evidence": "we said that the margin of the electric business is accretive in this quarter to the domestic business... But it's dilutive to the overall enterprise, right. The overall enterprise is operating at nearly 21%.",
+      "verified": true
+    },
+    {
+      "question": "What has been the price hike in October and is any further hike expected given the festive season?",
+      "answer": "Dinesh Thapar stated that a price round of about 30% of estimated full-quarter inflation was taken at the start of October. Future pricing depends on market dynamics, festive demand, and currency movements, noting that currency headwinds will not be fully covered by pricing due to their transient nature.",
+      "asked_by": "Raghunandhan N. L with Nuvama Research",
+      "evidence": "we've taken one round of pricing at the start of this month... we have taken about 30% of that cost cover in the first week of October that we've passed on.",
+      "verified": true
+    },
+    {
+      "question": "What is your read on the domestic EV market segment's potential, capacity constraints, expansion plans, network penetration, and market share tussle?",
+      "answer": "Discussed network expansion via 550 exclusive Chetak stores targeting 1,000 in 12 months, supply chain issues limiting shipments to 40,000 against 60,000 capacity, expanding capacity to 80,000 next quarter, and the intent to achieve leadership position.",
+      "asked_by": "Pramod Kumar",
+      "evidence": "So, we are going to continue to do this. Maybe we will have in about 12 months from now, 1,000 Chetak Exclusive stores.",
+      "verified": true
+    }
+  ],
+  "risks": [
+    {
+      "text": "Operating environment was difficult with inflationary pressures, logistic complexities, and capacities getting challenged for high-end bikes, exports and EVs.",
+      "evidence": "The operating environment was difficult with inflationary pressures, logistic complexities, and capacities getting challenged for high-end bikes, exports and EVs.",
+      "verified": true
+    },
+    {
+      "text": "Hyperinflationary input cost pressures with costs increasing in electrical components, proprietary parts, conversion charges, and metals.",
+      "evidence": "this last July to September quarter continued to see hyperinflationary input cost pressures, really with no immediate signs of these cost pressures cooling off.",
+      "verified": true
+    },
+    {
+      "text": "Supply chain availability constraints, volatile and erratic supply environment at both back end and front end.",
+      "evidence": "supply chain availability has also been quite constraining during the quarter. The supply environment has become increasingly volatile and erratic",
+      "verified": true
+    },
+    {
+      "text": "Potential currency headwinds if recent RBI-supported rupee levels persist.",
+      "evidence": "realizations for us in this month of October have been below last quarter's rate of 95.5. And if these levels were to persist... it would clearly be a bit of a headwind",
+      "verified": true
+    },
+    {
+      "text": "Channel stocks of old Classic and 100cc Pulsar acting as a drag on production, dispatches, and market share.",
+      "evidence": "So, the drag was the Classic and the 100cc. 100cc, we are not talking much about at this point of time. And the Classics will slowly get replaced",
+      "verified": true
+    },
+    {
+      "text": "Deficit monsoon and drought-like conditions in several states (Maharashtra, southern states, Northeast) posing potential headwinds for rural demand and harvest periods.",
+      "evidence": "Yes, there is an issue in many states, Maharashtra, some of the southern states, Northeast, which have been deficit in the monsoon and there's a drought-like condition over there.",
+      "verified": true
+    },
+    {
+      "text": "Exhaustion of the PLI scheme in the future (current print ends March 31, 2028).",
+      "evidence": "if you go by the current print of the scheme at the end of 31st March 2028, I think we'll need to wait and see what happens to the scheme at that point of time.",
+      "verified": true
+    },
+    {
+      "text": "Supply chain issues and arrivals caused a miss in EV shipments last month.",
+      "evidence": "There was a snafu with the supply chain, the arrivals, etcetera, there was an unfortunate miss.",
+      "verified": true
+    }
+  ],
+  "tone": {
+    "label": "positive",
+    "score": 0.8,
+    "rationale": "Management expressed high satisfaction with record-breaking financial and volume metrics across all business segments, despite acknowledging certain operational headwinds."
+  },
+  "grounding": {
+    "checked": 46,
+    "dropped": 0,
+    "flagged": 0,
+    "tldr_unsupported_numbers": {},
+    "chunks": 4,
+    "chunks_failed": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-11-28T03:28:51+00:00"
+}

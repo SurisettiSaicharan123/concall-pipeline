@@ -1,0 +1,277 @@
+{
+  "id": 10,
+  "company": "Tata Motors Limited",
+  "scrip_code": "",
+  "nse_symbol": "TMCV",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-23",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/TML2_27102026193839_NSEBSETranscript.pdf",
+  "source_urls": [
+    "https://nsearchives.nseindia.in/corporate/TML2_27102026193839_NSEBSETranscript.pdf"
+  ],
+  "tldr": [
+    "Q2 FY27 revenue grew 42% YoY to ₹23,900 crores with an EBITDA margin of 11.7%.",
+    "Standalone free cash flow reached ₹4,600 crores, supporting net cash of ₹11,300 crores.",
+    "H1 market share stood strong at 36.2%, though supply chain constraints and commodity inflation remain key headwinds.",
+    "Management anticipates further commodity cost increases of 150-200 bps in Q3."
+  ],
+  "management_commentary": [
+    {
+      "text": "Volume momentum translated into 42% revenue growth. Revenue for Q2 was ₹23,900 crores. EBITDA was about ₹2,800 crores, up 31% at a margin of 11.7%.",
+      "evidence": "Volume momentum translated into 42% revenue growth. Revenue for Q2 was ₹23,900 crores. EBITDA was about ₹2,800 crores, up 31% at a margin of 11.7%.",
+      "verified": true
+    },
+    {
+      "text": "Free cash flow was at ₹4,600 crores against ₹2,200 crores in Q2 last year, an improvement of ₹2,400 crore",
+      "evidence": "Free cash flow was at ₹4,600 crores against ₹2,200 crores in Q2 last year, an improvement of ₹2,400 crore",
+      "verified": true
+    },
+    {
+      "text": "With that, the net cash stood at ₹11,300 crores as at September 30 against ₹7,500 crores at March and ₹7,100 crores at June end",
+      "evidence": "With that, the net cash stood at ₹11,300 crores as at September 30 against ₹7,500 crores at March and ₹7,100 crores at June end",
+      "verified": true
+    },
+    {
+      "text": "Overall, our H1 VAHAN market share stands at 36.2%, which is 110 basis points higher than the FY26 level",
+      "evidence": "Overall, our H1 VAHAN market share stands at 36.2%, which is 110 basis points higher than the FY26 level",
+      "verified": true
+    },
+    {
+      "text": "Regarding the transporter profitability, as I said, quarter two started on a weaker wicket in the sense the transporter profitability did drop because of the diesel price increase, but gradually it has got passed through",
+      "evidence": "transporter profitability, as I said, quarter two started on a weaker wicket in the sense the transporter profitability did drop because of the diesel price increase, but gradually it has got passed through",
+      "verified": true
+    },
+    {
+      "text": "Our non-cyclical business, if you look at it on an overall basis, would approximately be around 20% of the revenue.",
+      "evidence": "our non-cyclical business, if you look at it on an overall basis, would approximately be around 20% of the revenue.",
+      "verified": true
+    }
+  ],
+  "guidance": [
+    {
+      "text": "We expect a further commodity cost increase in Q3 in the range of around maybe 150 to 200 bps, depending upon where some of the major commodities do settle.",
+      "evidence": "We expect a further commodity cost increase in Q3 in the range of around maybe 150 to 200 bps, depending upon where some of the major commodities do settle.",
+      "verified": true
+    },
+    {
+      "text": "Subject to the offer conditions being met, settlement is expected on 30 October 2026, when Tata Motors will pay the offer price for the shares tendered.",
+      "evidence": "Subject to the offer conditions being met, settlement is expected on 30 October 2026, when Tata Motors will pay the offer price for the shares tendered.",
+      "verified": true
+    },
+    {
+      "text": "For the overall quarter, maximum growth within this is likely to be in intermediate light to medium commercial vehicles, certainly double-digit. CV passenger also will see a double-digit growth, but heavy commercial vehicles and small commercial vehicles are likely to now see a single-digit growth",
+      "evidence": "For the overall quarter, maximum growth within this is likely to be in intermediate light to medium commercial vehicles, certainly double-digit. CV passenger also will see a double-digit growth, but heavy commercial vehicles and small commercial vehicles are likely to now see a single-digit growth",
+      "verified": true
+    },
+    {
+      "text": "The EV salience in the quarter gone by in SCV pickup was around 12%, and we expect this to go up in Q3... And I think we should then touch base again in Q4 to understand what is the actual level in Q4... and then try to provide an outlook for what it could be in the next year, that is FY28.",
+      "evidence": "The EV salience in the quarter gone by in SCV pickup was around 12%, and we expect this to go up in Q3... And I think we should then touch base again in Q4... and then try to provide an outlook for what it could be in the next year, that is FY28.",
+      "verified": true
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Heavy Commercial Vehicles (HCV)",
+      "notes": "H1 market share stands at 55.7%, improving by 50 bps over FY26.",
+      "evidence": "In Heavy Commercial Vehicles, we continue to maintain a strong leadership position in H1 market share at 55.7%, improving by 50 basis points over FY26.",
+      "verified": true
+    },
+    {
+      "segment": "ILMCV",
+      "notes": "H1 market share stands at 36.3%.",
+      "evidence": "In ILMCV, H1 market share stands at 36.3%, and a good part of this also has been due to supply chain constraints in this particular segment.",
+      "verified": true
+    },
+    {
+      "segment": "SCV Pickups",
+      "notes": "H1 market share improved to 27.6%, an increase of 130 bps over FY26.",
+      "evidence": "So, the trajectory has been positive, with H1 market share improving to 27.6%. So, it is an increase of 130 basis points over FY26.",
+      "verified": true
+    },
+    {
+      "segment": "CV Passenger",
+      "notes": "Registered H1 market share of 41.1%, up 500 bps over FY26.",
+      "evidence": "CV Passenger registered H1 market share of 41.1%, up 500 basis points over FY26, reflecting a strong momentum across the segment.",
+      "verified": true
+    },
+    {
+      "segment": "SCV pickup",
+      "notes": "EV salience in the quarter gone by was around 12%, expected to reach up to 20% due to supply chain debottlenecking and Delhi/NCR regulations.",
+      "evidence": "The EV salience in the quarter gone by in SCV pickup was around 12%... I do see a potential of the EV salience reaching easily up to 20%.",
+      "verified": true
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Q2 Wholesales",
+      "value": "1,35,100 units",
+      "context": "Q2 FY27",
+      "evidence": "Q2 wholesales were at 1,35,100 units, up 42% year-on-year and up 24% sequentially.",
+      "verified": true
+    },
+    {
+      "metric": "Standalone Revenue",
+      "value": "₹23,900 crores",
+      "context": "Q2 FY27",
+      "evidence": "Revenue for Q2 was ₹23,900 crores.",
+      "verified": true
+    },
+    {
+      "metric": "Standalone EBITDA",
+      "value": "₹2,800 crores",
+      "context": "Q2 FY27",
+      "evidence": "EBITDA was about ₹2,800 crores, up 31% at a margin of 11.7%.",
+      "verified": true
+    },
+    {
+      "metric": "Standalone EBIT Margin",
+      "value": "9.7%",
+      "context": "Q2 FY27",
+      "evidence": "EBIT margin was at 9.7%, down 50 basis points YoY.",
+      "verified": true
+    },
+    {
+      "metric": "Free Cash Flow (Standalone)",
+      "value": "₹4,600 crores",
+      "context": "Q2 FY27",
+      "evidence": "Free cash flow was at ₹4,600 crores against ₹2,200 crores in Q2 last year",
+      "verified": true
+    },
+    {
+      "metric": "Auto ROCE",
+      "value": "65%",
+      "context": "trailing 12-month basis",
+      "evidence": "The Auto ROCE was 65% on a trailing 12-month basis against 68% at the end of Q1",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated Revenue",
+      "value": "₹25,300 crores",
+      "context": "Q2 FY27",
+      "evidence": "The consolidated revenue for Q2 was ₹25,300 crores, up 36% YoY.",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated Free Cash Flow",
+      "value": "₹3,000 crores",
+      "context": "Q2 FY27",
+      "evidence": "Consolidated free cash flow was ₹3,000 crores against ₹2,000 crores in Q2 FY26.",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated Net Cash",
+      "value": "₹15,900 crores",
+      "context": "As at September 30",
+      "evidence": "Net cash stood at ₹15,900 crores as at September 30 against ₹13,700 crores at March end",
+      "verified": true
+    },
+    {
+      "metric": "Q2 FCF",
+      "value": "₹4,600 crore",
+      "context": "Q2",
+      "evidence": "Q2 FCF of ₹4,600 crore included a ₹2,700 crore working capital release",
+      "verified": true
+    },
+    {
+      "metric": "Working capital release in Q2 FCF",
+      "value": "₹2,700 crore",
+      "context": "Q2",
+      "evidence": "included a ₹2,700 crore working capital release, mainly from payables acceptances.",
+      "verified": true
+    },
+    {
+      "metric": "Non-cyclical business revenue contribution",
+      "value": "approximately 20%",
+      "context": "Overall basis",
+      "evidence": "our non-cyclical business, if you look at it on an overall basis, would approximately be around 20% of the revenue.",
+      "verified": true
+    },
+    {
+      "metric": "EV salience in SCV pickup",
+      "value": "around 12%",
+      "context": "Quarter gone by",
+      "evidence": "The EV salience in the quarter gone by in SCV pickup was around 12%",
+      "verified": true
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "On the Indonesia order, what is the delivery plan for FY27-FY28? And is there any visibility if there will be repeat or newer orders in FY29, or there may be a decline in LCV exports after FY28?",
+      "answer": "Indonesia order to a large extent will be delivered over two years (this financial year and the next financial year) at a rate of 4,500 to 5,000 a month. Total order is almost 70,000.",
+      "asked_by": "Kapil, Nomura",
+      "evidence": "As we have said in the last analyst call also, Indonesia order to a large extent will be delivered over two years, so this financial year and the next financial year. And currently, we are supplying at the rate of anywhere between 4,500 to 5,000 a month. The total order is almost of 70,000.",
+      "verified": true
+    },
+    {
+      "question": "For IVECO, do you see any hurdle to reach the 80% threshold?",
+      "answer": "Transaction is progressing well in line with expectations, best and final offer is EUR14.40 per share, confident of successful completion.",
+      "asked_by": "Raghu, Nuvama",
+      "evidence": "See, let me give a larger perspective on this IVECO transaction. So, the whole of IVECO transaction continues to progress well and in line with our expectations.",
+      "verified": true
+    },
+    {
+      "question": "Fleet utilization levels are lower on a YoY basis in HCV trucks, ICV cargo, and SCVs. Do you see any concern on transporter sentiment?",
+      "answer": "Fleet utilization started on a weaker side in Q2, but consistently improved through the quarter.",
+      "asked_by": "Raghu, Nuvama",
+      "evidence": "See, actually, the fleet utilization started on a weaker side in Q2, but through the quarter, the fleet utilization has consistently improved.",
+      "verified": true
+    },
+    {
+      "question": "Why were ASPs flat? And what are the average discounts in Q2 versus Q1?",
+      "answer": "Domestic ASPs went up, but overall ASPs were flat due to higher volume percentage of light and small commercial vehicles exported for the Indonesia order.",
+      "asked_by": "Raghu, Nuvama",
+      "evidence": "The reason why you see the ASPs flat is, as I mentioned, is the higher amount of light and small commercial vehicles being exported as a part of the Indonesia order.",
+      "verified": true
+    },
+    {
+      "question": "How are we placed on capacity? Is there any need to add capacity for trucks, LCVs, or buses, given that the growth has been quite strong?",
+      "answer": "The larger bottleneck has been the supply chain capacity due to significant growth in demand across segments. Specific and targeted debottlenecking actions have been done and will continue through Q3 and Q4.",
+      "asked_by": "Gunjan of BofA (via Sneha Gavankar)",
+      "evidence": "the larger bottleneck has been the supply chain capacity, the reason being significant growth in demand across most of the segments... we have done very specific and targeted debottlenecking actions.",
+      "verified": true
+    }
+  ],
+  "risks": [
+    {
+      "text": "Commodity inflation continues to be a major headwind, with steel and rubber acting as the largest drivers.",
+      "evidence": "Commodity inflation actually continues to be a major headwind, and beyond that, of course, we keep monitoring the oil prices, but commodity inflation has already been played out over Q1, Q2, and even in Q3, we see that happening again.",
+      "verified": true
+    },
+    {
+      "text": "Diesel prices and interest rates remain important monitorables for demand.",
+      "evidence": "I think on the headwinds, as I said in the beginning, diesel prices will continue to be a very important monitorable, as also the interest rates.",
+      "verified": true
+    },
+    {
+      "text": "Transporter profitability did drop in quarter two because of the diesel price increase.",
+      "evidence": "transporter profitability did drop because of the diesel price increase",
+      "verified": true
+    },
+    {
+      "text": "Supply chain capacity constraints and shortfalls in common commodities (castings, machining capacity, sheet metal stamping), proprietary items, and imported aggregates/battery cells.",
+      "evidence": "the larger bottleneck has been the supply chain capacity... for some of the common commodities like castings, machining capacity, sheet metal stamping, I think these are some of the capacities which have become short.",
+      "verified": true
+    },
+    {
+      "text": "Unprecedented commodity inflation, particularly from steel prices hitting the auto and CV industry.",
+      "evidence": "unprecedented commodity inflation that one has seen... the kind of hit that the auto industry, and within that, the CV industry has had because of the steel prices",
+      "verified": true
+    }
+  ],
+  "tone": {
+    "label": "positive",
+    "score": 0.7,
+    "rationale": "Management expressed strong confidence driven by significant volume momentum, robust revenue growth, and substantial free cash generation despite certain macro headwinds."
+  },
+  "grounding": {
+    "checked": 38,
+    "dropped": 0,
+    "flagged": 0,
+    "tldr_unsupported_numbers": {},
+    "chunks": 3,
+    "chunks_failed": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-11-28T03:29:42+00:00"
+}

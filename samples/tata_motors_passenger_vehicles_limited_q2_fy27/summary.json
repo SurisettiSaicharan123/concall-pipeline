@@ -1,0 +1,386 @@
+{
+  "id": 1,
+  "company": "Tata Motors Passenger Vehicles Limited",
+  "scrip_code": "",
+  "nse_symbol": "TMPV",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-11-13",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_19112026202307_NSEBSETranscriptQ2FY27.pdf",
+  "source_urls": [
+    "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_19112026202307_NSEBSETranscriptQ2FY27.pdf"
+  ],
+  "tldr": [
+    "TMPV Group consolidated revenue grew 34% YoY to ~Rs. 96,000-97,000 Cr, but EBIT margin contracted sequentially to 1.1% on adverse mix and commodity pressures.",
+    "JLR faced severe headwinds in China with wholesales down 45% YoY, leading to a revised FY27 EBIT guidance of 2% to 3% and expected cash outflow of circa GBP 1.25 billion.",
+    "Domestic India business achieved record revenue of Rs. 20,000 Cr (up 50% YoY), with EV penetration reaching 23% and EV market share rising to 43%.",
+    "Consolidated net debt stood at ~Rs. 51,000 Cr with plans to lower it to around Rs. 47,000 Cr by year-end, while JLR recorded GBP 530 million in restructuring charges."
+  ],
+  "management_commentary": [
+    {
+      "text": "TMPV Group achieved strong year-on-year revenue growth of 34% driven by JLR's recovery, though EBIT margin contracted sequentially due to adverse product mix at JLR and domestic commodity pressures.",
+      "evidence": "Consolidated revenue for TMPV Group was ~96,000Cr, close to Rs. 97,000 Cr, up 34% yearon-year. EBITDA margin was 6.2%, EBIT margin 1.1%",
+      "verified": true
+    },
+    {
+      "text": "The domestic Indian PV industry maintained strong momentum led by structural growth in greener powertrains such as CNG and EVs.",
+      "evidence": "The passenger vehicle industry continued its strong momentum during the quarter with volumes at 1.36 million units, growing by approximately 29% year-on-year. Greener powertrains have been driving this growth",
+      "verified": true
+    },
+    {
+      "text": "JLR faces present operational and regional challenges particularly in China and MENA, though long-term pipeline launches are progressing.",
+      "evidence": "So, with the launch of the Range Rover BEV, Range Rover Sport BEV, and the reveal of Jaguar Type 01, the future for JLR is really starting to look bright. But the present is challenging.",
+      "verified": true
+    },
+    {
+      "text": "For cumulative accruals, H1 was about Rs. 830 Cr to Rs. 831 Cr, with Q2 at about Rs. 530 Cr, expected to be the minimum run rate maintained towards H2.",
+      "evidence": "Rs. 830 Cr is the cumulative accruals over Q1 and Q2. In Q2 itself, it's about Rs. 530 Cr, and we believe that at least that's the minimum run rate we are going to maintain",
+      "verified": true
+    },
+    {
+      "text": "EV volume penetration stood at 23%, and EV revenue accounted for more than a third of overall revenue.",
+      "evidence": "23% is the volume penetration. For revenue, this would be now greater than a third of the overall revenue for EV.",
+      "verified": true
+    },
+    {
+      "text": "Tata Motors took about a 1.7% price increase across three hikes in April, July, and September across ICE and EV portfolios.",
+      "evidence": "I think across the ICE and EV portfolio on average, we have taken about 1.7% price increase across three hikes in April, July and September.",
+      "verified": true
+    },
+    {
+      "text": "Freelander brand income will not be consolidated line-by-line in the P&L; it represents license fee income from Chery.",
+      "evidence": "Freelander for us is not consolidated. It's a license fee income that we receive from Chery, that license being in relation to the brand that they have licensed for us",
+      "verified": true
+    },
+    {
+      "text": "JLR recorded restructuring costs of GBP 530 million in the quarter, with GBP 295 million related to the voluntary redundancy program.",
+      "evidence": "GBP 530 million this quarter, of which GBP 295 million was related to the voluntary redundancy program.",
+      "verified": true
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Consolidated net debt is projected to decrease to around Rs. 47,000 Cr by year-end.",
+      "evidence": "We expect to close the year lower at around Rs. 47,000 Cr as some of that unwinds.",
+      "verified": true
+    },
+    {
+      "text": "JLR revised its FY27 guidance to an EBIT margin of 2% to 3% with a cash outflow of circa GBP 1.25 billion.",
+      "evidence": "so we will have to change our FY27 guidance, now expecting EBIT in the 2% to 3% range and cash outflow of circa GBP 1.25 billion.",
+      "verified": true
+    },
+    {
+      "text": "JLR targets double-digit EBITDA and cash generation in FY28, aiming to return to net cash by the end of FY30.",
+      "evidence": "we are targeting double-digit EBITDA and cash generation in FY28 and aim to return to net cash by the end of FY30",
+      "verified": true
+    },
+    {
+      "text": "JLR aims to save GBP 1.7 billion over two years and reset its breakeven to 300,000 units.",
+      "evidence": "We are underway in all of our missions to reset our breakevens to 300,000 units... And we've committed to save GBP 1.7 billion over two years",
+      "verified": true
+    },
+    {
+      "text": "Domestic EV production is targeted to ramp up from roughly 16,000 units to 20,000 units over the next two to three months.",
+      "evidence": "and the effort is that in the next two to three months, we increase our production from roughly 16,000, which has been for the last two to three months, we now move towards the 20,000 level",
+      "verified": true
+    },
+    {
+      "text": "Capex for the domestic business in FY27 is guided to be between 6% to 7% of revenue.",
+      "evidence": "So we don't give a specific number, but just to give you guidance, it will be between 6% to 7% of the revenue.",
+      "verified": true
+    },
+    {
+      "text": "Workforce reduction of 4,000 people over the next year is expected to deliver GBP 400 million per year of ongoing savings across P&L and capitalized cash savings.",
+      "evidence": "4,000 people leaving our organization over the next year or so. And that should deliver all in, including all fringe costs, etc., to the tune of GBP 400 million per year of ongoing savings.",
+      "verified": true
+    },
+    {
+      "text": "Range Rover GT will launch as a BEV only early next year, followed by an HEV later.",
+      "evidence": "Range Rover GT. It will get launched as a BEV only early next year, and it will come as an HEV, a hybrid electric vehicle, within a reasonable timeframe of the launch",
+      "verified": true
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "India / Domestic Business",
+      "notes": "Record revenue of Rs. 20,000 Cr up 50% YoY; average monthly offtake at 67,000 units, EV penetration at 23%, and EV market share at 43%.",
+      "evidence": "Moving on to the India business. The industry demand remained robust, and our intense launch sequence through the year has been delivering well. Average monthly offtakes were 67,000 units",
+      "verified": true
+    },
+    {
+      "segment": "Jaguar Land Rover (JLR)",
+      "notes": "Q2 wholesales were 82,000 units with revenue of GBP 5.9 billion; faced negative cash flow of GBP 540 million, with Defender wholesale strength up over 20% YTD.",
+      "evidence": "We sold 82,000 units in the quarter with revenue of GBP 5.9 billion. This is flat versus Q1, but significantly up on Q2 last year.",
+      "verified": true
+    },
+    {
+      "segment": "EV and CNG (Domestic)",
+      "notes": "Supply is significantly falling short of demand due to production constraints.",
+      "evidence": "But from a powertrain perspective, I already mentioned that EV and CNG, we are significantly falling short of the demand.",
+      "verified": true
+    },
+    {
+      "segment": "JLR (Jaguar Land Rover)",
+      "notes": "China volume share fell sharply from about 17% last year. Invested GBP 11.5 billion of GBP 15-18 billion 5-year plan with 5 vehicles launching in next 18 months.",
+      "evidence": "China share in our overall portfolio used to be about 17% odd till last year. And this year it has come down sharply.",
+      "verified": true
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Consolidated Revenue",
+      "value": "~96,000Cr, close to Rs. 97,000 Cr",
+      "context": "Q2 FY27, up 34% YoY",
+      "evidence": "Consolidated revenue for TMPV Group was ~96,000Cr, close to Rs. 97,000 Cr, up 34% yearon-year.",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated EBITDA Margin",
+      "value": "6.2%",
+      "context": "Q2 FY27",
+      "evidence": "EBITDA margin was 6.2%, EBIT margin 1.1%, and PBT before exceptional items stood at around Rs. 400 Cr.",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated EBIT Margin",
+      "value": "1.1%",
+      "context": "Q2 FY27 (down from 2.4% sequentially)",
+      "evidence": "Sequentially, EBIT margins moved from 2.4% to 1.1% as adverse mix at JLR and continuing commodity pressures in India weighed on margins.",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated PBT before exceptional items",
+      "value": "around Rs. 400 Cr",
+      "context": "Q2 FY27",
+      "evidence": "and PBT before exceptional items stood at around Rs. 400 Cr.",
+      "verified": true
+    },
+    {
+      "metric": "Exceptional Charges",
+      "value": "Rs. 6,700 Cr",
+      "context": "Q2 FY27",
+      "evidence": "We also recognized exceptional charges of Rs. 6,700 Cr this quarter, reflecting some of the difficult but necessary actions we've taken at JLR",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated Net Debt",
+      "value": "~Rs. 51,000 Cr",
+      "context": "End of Q2 FY27",
+      "evidence": "Our consolidated net debt closed at ~Rs. 51,000 Cr at the end of the quarter",
+      "verified": true
+    },
+    {
+      "metric": "Domestic India Revenue",
+      "value": "Rs. 20,000 Cr",
+      "context": "Q2 FY27, up 50% YoY",
+      "evidence": "Revenue touched a record Rs. 20,000 Cr in the quarter, up 50% year-on-year.",
+      "verified": true
+    },
+    {
+      "metric": "Domestic Average Monthly Offtake",
+      "value": "67,000 units",
+      "context": "Q2 FY27, up 40% YoY",
+      "evidence": "Average monthly offtakes were 67,000 units on an average in Q2, up 40% year-on-year, with the Vahan market share at 14.3%.",
+      "verified": true
+    },
+    {
+      "metric": "Domestic EV Penetration",
+      "value": "23%",
+      "context": "Q2 FY27",
+      "evidence": "Alternate powertrains now account for more than half of volumes with EV penetration at 23%.",
+      "verified": true
+    },
+    {
+      "metric": "Domestic EV Market Share",
+      "value": "43%",
+      "context": "Q2 FY27",
+      "evidence": "Our EV market share rose to 43% despite rising competition reinforcing our market leadership",
+      "verified": true
+    },
+    {
+      "metric": "Domestic H1 Capex",
+      "value": "Rs. 2,700 Cr",
+      "context": "H1 FY27",
+      "evidence": "H1 Capex was Rs. 2,700 Cr. We are running at roughly similar levels as last year",
+      "verified": true
+    },
+    {
+      "metric": "Domestic H1 Free Cash Flow",
+      "value": "about Rs. 2,000 Cr",
+      "context": "H1 FY27",
+      "evidence": "H1 free cash f low was positive at about Rs. 2,000 Cr, aided by favorable working capital and receipt of last year's PLI cash release.",
+      "verified": true
+    },
+    {
+      "metric": "JLR Q2 Revenue",
+      "value": "GBP 5.9 billion",
+      "context": "Q2 FY27",
+      "evidence": "We sold 82,000 units in the quarter with revenue of GBP 5.9 billion.",
+      "verified": true
+    },
+    {
+      "metric": "JLR Q2 Free Cash Flow",
+      "value": "GBP 540 million negative",
+      "context": "Q2 FY27",
+      "evidence": "But cash f ow was GBP 540 million negative given the scale of our current product investments and the market pressures I'll come on to describe.",
+      "verified": true
+    },
+    {
+      "metric": "JLR Exceptional Charge",
+      "value": "GBP 530 million",
+      "context": "Q2 FY27",
+      "evidence": "As a note, below PBT, we took an exceptional charge of GBP 530 million in the quarter. GBP 295 million of this was related to our voluntary redundancy program",
+      "verified": true
+    },
+    {
+      "metric": "JLR H1 Investments",
+      "value": "GBP 1.76 billion",
+      "context": "H1 FY27",
+      "evidence": "The total for the first half of the year was GBP 1.76 billion, and we're expecting H2 to be marginally below this",
+      "verified": true
+    },
+    {
+      "metric": "Cumulative accruals",
+      "value": "Rs. 830 Cr",
+      "context": "over Q1 and Q2 (H1)",
+      "evidence": "Rs. 830 Cr is the cumulative accruals over Q1 and Q2. In Q2 itself, it's about Rs. 530 Cr",
+      "verified": true
+    },
+    {
+      "metric": "Retail sales growth during festive period",
+      "value": "about 10%",
+      "context": "compared to festive period last year",
+      "evidence": "we were able to grow by about 10% in retail growth as compared to the festive period last year.",
+      "verified": true
+    },
+    {
+      "metric": "Average price increase",
+      "value": "about 1.7%",
+      "context": "across three hikes in April, July and September",
+      "evidence": "on average, we have taken about 1.7% price increase across three hikes in April, July and September.",
+      "verified": true
+    },
+    {
+      "metric": "JLR five-year investment program",
+      "value": "GBP 15 to GBP 18 billion",
+      "context": "GBP 11.5 billion invested already",
+      "evidence": "we have an investment program of GBP 15 to GBP 18 million -- billion, sorry, over five years. And we've invested GBP 11.5 billion of that already.",
+      "verified": true
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "What percentage of bookings are from EVs, what are the waiting periods/inventory levels, and what is the status of PLI coverage?",
+      "answer": "Roughly 30% of bookings and 40% to 45% of pending bookings are EVs. Channel inventory is low at 10 days for EVs (vs 27-28 days overall). Production is planned to scale to 20,000 units. PLI portfolio coverage is around 40% with two models awaiting approval.",
+      "asked_by": "Kapil",
+      "evidence": "roughly 30% of bookings are EV bookings, whereas nearly 40% to 45% of pending bookings are EVs today... We have only 10 days of inventory for EVs",
+      "verified": true
+    },
+    {
+      "question": "What is the expected EV penetration for TMPV by next year?",
+      "answer": "EV penetration is expected to reach around 25% or higher next year compared to the current run rate of 23%.",
+      "asked_by": "Kapil",
+      "evidence": "I think right now we are trending at 23%. We expect to grow both in ICE and EV. So, it would be around 25% or slightly above that.",
+      "verified": true
+    },
+    {
+      "question": "How do you see the commodity impact? You have seen an intense level of commodity in Q1 and Q2. What's your expectation in Q3, and how are you looking at prices hikes moving ahead?",
+      "answer": "Q1 and Q2 saw significant commodity and FX impacts. Q3 still has adverse impacts on steel, rubber, and copper, but some softening in others. A price hike is planned for Q4 and potentially one in Q3.",
+      "asked_by": "Raghu",
+      "evidence": "Price hikes, yes, it is going to happen in Q4, slightly higher than what we have been taking... One price increase in Q3 and maybe another in Q4.",
+      "verified": true
+    },
+    {
+      "question": "Why are we not looking for faster rate of price increase when the RM inflation is so high? And are we really worried about demand going down since the growth has been so high in that last couple of quarters?",
+      "answer": "Management takes a mid-term view of commodity cycles, combining gradual price increases with cost reduction rather than step-jumps that could hurt demand.",
+      "asked_by": "Nishit",
+      "evidence": "Of course, a step jump in price can impact demand and therefore we have been taking rather more frequent and gradual price increases and that will be the approach going forward also.",
+      "verified": true
+    },
+    {
+      "question": "Do you really see disruption in the China market playing out in other markets too?",
+      "answer": "Chinese OEMs are tech- and interior-heavy. While the China market itself is down 30% with price pressure, core luxury offerings (Range Rover, Defender) in markets like the UK hold their own, though lower-end residual values face pressure.",
+      "asked_by": "Kapil",
+      "evidence": "the Chinese market itself overall is down almost 30%. And, to that extent, there is quite a bit of competitive intensity out there",
+      "verified": true
+    },
+    {
+      "question": "We have a small cut in revenue guidance, is that mainly due to China? And we've also seen gross margin compression this quarter, led to EBIT margin decline. Is that purely because of mix, or have we seen commodity inflation in JLR too?",
+      "answer": "The guidance cut is driven by China not hitting plans. Cost inflation in copper, aluminum, and petrochemicals was present but offset by material cost reduction. Gross margin was impacted by negative regional and vehicle mix.",
+      "asked_by": "Raghu",
+      "evidence": "if it had hit the plans that we set out for it at the start of the year, then there would not have been a change in guidance. So, yes, I think you can reasonably assume your first point is correct.",
+      "verified": true
+    },
+    {
+      "question": "What are really the drivers in the FCF turnaround in FY28, which you've given in the outlook?",
+      "answer": "Turnaround will be driven by 5 vehicle launches over the next 18 months (from GBP 11.5 billion already invested), which will increase EBITDA while capex peaks and declines.",
+      "asked_by": "Kumar Rakesh",
+      "evidence": "those vehicles will drive our EBITDA up at the same time as our investment levels will start to peak and come down. So, that's where the turnaround in cash generation will come from.",
+      "verified": true
+    },
+    {
+      "question": "The PLI scheme is expiring in 2028, so how do you really look at the profitability of the new trials beyond that?",
+      "answer": "A combination of steep 12-18 month cost reduction initiatives and progressive price increases across models will offset the expiring PLI benefits.",
+      "asked_by": "Chandru",
+      "evidence": "And, as a combination of these two, we are confident that we will be able to offset the benefit that we are getting currently for PLI.",
+      "verified": true
+    }
+  ],
+  "risks": [
+    {
+      "text": "Rising input costs across steel, rubber, and copper, along with periodic foreign exchange resets, are expected to keep commodity pressures elevated in Q3.",
+      "evidence": "We expect commodity pressures to remain elevated in Q3 with further increases in steel, rubber, and copper and the periodic FX resets that we expect to come through.",
+      "verified": true
+    },
+    {
+      "text": "China domestic automotive market is declining rapidly and suffering from significant overcapacity, leading to a 45% YoY plunge in JLR's quarterly wholesales.",
+      "evidence": "the China market, far from stabilizing, is continuing to decline at alarming speed. Our wholesales were down 45% year-over-year in that quarter",
+      "verified": true
+    },
+    {
+      "text": "Geopolitical conflict in MENA is dampening demand and disrupting regional logistics.",
+      "evidence": "MENA demand and logistics continues to struggle as a result of the conflict",
+      "verified": true
+    },
+    {
+      "text": "Global headwinds including tightening regulatory environments and expanding trade protectionism are driving up business costs.",
+      "evidence": "regulatory environments are tightening, and hard or soft trade protectionism is becoming endemic.",
+      "verified": true
+    },
+    {
+      "text": "The Chinese automotive market is down nearly 30% with high competitive intensity and luxury tax interventions hurting prices.",
+      "evidence": "Chinese market itself overall is down almost 30%. And, to that extent, there is quite a bit of competitive intensity out there, and with the interventions currently happening be it on the luxury tax, etc., there is also a significant price challenge",
+      "verified": true
+    },
+    {
+      "text": "Residual values at the lower end of the portfolio are coming under stress due to competitive pricing from other brands.",
+      "evidence": "It is impacting the lower end of our portfolio where residual values are coming into stress",
+      "verified": true
+    },
+    {
+      "text": "Production capacity is currently constrained across models including domestic EV, CNG, and Aeris.",
+      "evidence": "I think it is difficult from a model perspective because right now we are constrained on production.",
+      "verified": true
+    },
+    {
+      "text": "Potential supply chain bottlenecks are watched closely around semicon and DRAM chips.",
+      "evidence": "at the moment it is more focused on semicon and DRAM chips than it is in terms of lithium, cobalt, nickel or whatever goes into BEVs.",
+      "verified": true
+    }
+  ],
+  "tone": {
+    "label": "cautious",
+    "score": -0.2,
+    "rationale": "Management expressed caution due to immediate operational headwinds, severe market decline in China, and margin pressure at JLR, despite underlying domestic EV momentum."
+  },
+  "grounding": {
+    "checked": 56,
+    "dropped": 0,
+    "flagged": 0,
+    "tldr_unsupported_numbers": {},
+    "chunks": 3,
+    "chunks_failed": 0
+  },
+  "model": "gemini-flash-latest",
+  "generated_at": "2026-11-28T03:20:32+00:00"
+}

@@ -1,0 +1,292 @@
+{
+  "id": 7,
+  "company": "Infosys Limited",
+  "scrip_code": "",
+  "nse_symbol": "INFY",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-23",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/Infosys_28102026173824_SE_filing_Earnings_call_transcript.pdf",
+  "source_urls": [
+    "https://nsearchives.nseindia.in/corporate/Infosys_28102026173824_SE_filing_Earnings_call_transcript.pdf"
+  ],
+  "tldr": [
+    "Q2 FY27 revenue grew by 1.5% YoY and 1.2% sequentially in constant currency terms, with operating margins at 21%.",
+    "AI revenue reached 10.5% of total revenue, exhibiting strong sequential growth of 29%.",
+    "Large deal TCV stood at $5.2 billion for the quarter, which includes two mega deals.",
+    "Full-year revenue growth guidance was revised to 1% to 2% YoY in constant currency, while operating margin guidance remains at 20% to 22%."
+  ],
+  "management_commentary": [
+    {
+      "text": "Our revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms.",
+      "evidence": "Our revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms.",
+      "verified": true
+    },
+    {
+      "text": "AI revenue was a standout at 10.5% of our revenue, growing at 29% sequentially. And last quarter, it was at 8.2%.",
+      "evidence": "AI revenue was a standout at 10.5% of our revenue, growing at 29% sequentially. And last quarter, it was at 8.2%.",
+      "verified": true
+    },
+    {
+      "text": "Large deals were another standout at $5.2 bn for the quarter. This includes two mega deals.",
+      "evidence": "Large deals were another standout at $5.2 bn for the quarter. This includes two mega deals.",
+      "verified": true
+    },
+    {
+      "text": "The two mega deals that we signed, one of that was renewal, the other one is a net new. And the net new is only going to ramp up from later part of Q4.",
+      "evidence": "The two mega deals that we signed, one of that was renewal, the other one is a net new. And the net new is only going to ramp up from later part of Q4.",
+      "verified": true
+    },
+    {
+      "text": "If you see last many years -- last couple of years, we have been able to maintain our margin at 21% despite all the headwinds while investing in the business...",
+      "evidence": "If you see last many years -- last couple of years, we have been able to maintain our margin at 21% despite all the headwinds",
+      "verified": true
+    },
+    {
+      "text": "Overall attrition number that Jayesh shared is lower this quarter than the previous quarter inന്ത്he range of 12% to 13%.",
+      "evidence": "overall attrition number that Jayesh shared is lower this quarter than the previous quarter in the range of 12% to 13%.",
+      "verified": true
+    },
+    {
+      "text": "For H1, operating margin stood at 21% at the midpoint of our guided range.",
+      "evidence": "For H1, operating margin stood at 21% at the midpoint of our guided range.",
+      "verified": true
+    },
+    {
+      "text": "Headcount growth and continued focus on recruitment at college, 8,000 in the quarter and 20,000 for the full year.",
+      "evidence": "8,000 in the quarter and 20,000 for the full year.",
+      "verified": true
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Based on our Q2 performance and revised outlook for rest of the year, our revenue growth guidance is 1% to 2% YoY in constant currency terms.",
+      "evidence": "Based on our Q2 performance and revised outlook for rest of the year, our revenue growth guidance is 1% to 2% YoY.in constant currency terms.",
+      "verified": true
+    },
+    {
+      "text": "Our operating margin guidance remains at 20% to 22% for the year.",
+      "evidence": "Our operating margin guidance remains at 20% to 22% for the year.",
+      "verified": true
+    },
+    {
+      "text": "We expect effective tax rate for range of 29% to 30%.",
+      "evidence": "We expect effective tax rate for the year to be in the range of 29% to 30%.",
+      "verified": true
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Financial Services",
+      "notes": "Good strength observed with robust large deal signings of more than $3.5 bn in Q2.",
+      "evidence": "We see really good strength on the Financial Services.",
+      "verified": true
+    },
+    {
+      "segment": "Energy Utilities",
+      "notes": "Good strength observed in the sector.",
+      "evidence": "We see good strength on Energy Utilities.",
+      "verified": true
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Good strength observed despite near-term pressures from a large client.",
+      "evidence": "We see good strength on the Manufacturing.",
+      "verified": true
+    },
+    {
+      "segment": "Retail",
+      "notes": "Weakness observed due to lower third-party revenues, subdued environment, and macro uncertainty leading to soft consumer demand and ramp-downs.",
+      "evidence": "And we see some weakness on the Retail",
+      "verified": true
+    },
+    {
+      "segment": "Hi-Tech",
+      "notes": "Impacted by lower third-party revenues and reduced spend in a few large clients due to cost pressures.",
+      "evidence": "and we see some weakness on the Hi-Tech.",
+      "verified": true
+    },
+    {
+      "segment": "North America",
+      "notes": "Experienced softness over the last few quarters, aligned with industry phenomena.",
+      "evidence": "The US has been softer over the last few quarters, and that is pretty much of the industry phenomena.",
+      "verified": true
+    },
+    {
+      "segment": "Europe and Rest of the World",
+      "notes": "Has performed stronger.",
+      "evidence": "The Europe and the rest of the market has been stronger.",
+      "verified": true
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Q2 Revenue Growth YoY",
+      "value": "1.5%",
+      "context": "Q2 YoY in constant currency terms",
+      "evidence": "Our revenue growth for Q2 was 1.5% YoY and 1.2% sequentially in constant currency terms.",
+      "verified": true
+    },
+    {
+      "metric": "AI Revenue percentage",
+      "value": "10.5%",
+      "context": "Q2 total revenue",
+      "evidence": "AI revenue was a standout at 10.5% of our revenue, growing at 29% sequentially.",
+      "verified": true
+    },
+    {
+      "metric": "Large deals TCV",
+      "value": "$5.2 bn",
+      "context": "For the quarter",
+      "evidence": "Large deals were another standout at $5.2 bn for the quarter.",
+      "verified": true
+    },
+    {
+      "metric": "Operating margin",
+      "value": "21%",
+      "context": "For the quarter and H1",
+      "evidence": "Operating margin was stable at 21%.",
+      "verified": true
+    },
+    {
+      "metric": "Free cash flow",
+      "value": "$928 mn",
+      "context": "For the quarter, 113% of net profit",
+      "evidence": "Free cash flow was strong at $928 mn (Editor’s comment) for the quarter.",
+      "verified": true
+    },
+    {
+      "metric": "Attrition rate",
+      "value": "12.7%",
+      "context": "Current quarter",
+      "evidence": "Attrition reduced to 12.7% versus 13% sequentially.",
+      "verified": true
+    },
+    {
+      "metric": "Q2 revenues",
+      "value": "$5,145 mn",
+      "context": "Q2",
+      "evidence": "Q2 revenues were $5,145 mn, an increase of 1.2% sequentially and 1.5% on YoY in constant currency terms.",
+      "verified": true
+    },
+    {
+      "metric": "Onsite mix",
+      "value": "22.6%",
+      "context": "H1",
+      "evidence": "Onsite mix reduced further to 22.6%, reflecting our sustained efforts to help clients achieve cost reductions. For H1, onsite mix was down by 0.7%.",
+      "verified": true
+    },
+    {
+      "metric": "Utilization, including trainees",
+      "value": "85.4%",
+      "context": "Sequential Q2",
+      "evidence": "Utilization, including trainees improved by 0.5%, sequentially to 85.4%",
+      "verified": true
+    },
+    {
+      "metric": "Net headcount increase",
+      "value": "4,400 employees",
+      "context": "H1",
+      "evidence": "Net headcount increased by about 4,400 employees.",
+      "verified": true
+    },
+    {
+      "metric": "Freshers hired",
+      "value": "13,000",
+      "context": "H1",
+      "evidence": "We hired about 13,000 freshers in H1 in line with our target of approximately 20,000 for FY27.",
+      "verified": true
+    },
+    {
+      "metric": "DSO",
+      "value": "64 days",
+      "context": "Q2, down by seven days YoY",
+      "evidence": "DSO for the quarter was 64, down by seven days compared to DSO last year.",
+      "verified": true
+    },
+    {
+      "metric": "Cash and cash equivalents",
+      "value": "$4.7 bn",
+      "context": "End of Q2",
+      "evidence": "We ended the quarter with cash and cash equivalents at $4.7 bn and a debt-free balance sheet.",
+      "verified": true
+    },
+    {
+      "metric": "EPS",
+      "value": "`19.32",
+      "context": "Q2, up 8.7% YoY",
+      "evidence": "EPS for the quarter stood at `19.32, up 8.7% on a Y-on-Y basis.",
+      "verified": true
+    },
+    {
+      "metric": "Interim dividend",
+      "value": "`26",
+      "context": "Increase of 13% YoY",
+      "evidence": "The Board has announced an interim dividend of `26, an increase of 13% compared to last year.",
+      "verified": true
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Could you just talk a bit about the nature of work in this net new mega deal? And does it also have any margin implications during the ramp up phase?",
+      "answer": "Salil Parekh stated it is a business transformation opportunity using AI for tech and ops work, with no real margin impact during the transition this year.",
+      "asked_by": "Surendra Goyal from Citi",
+      "evidence": "We do not see any real margin impact on the transition in this year at all on this one.",
+      "verified": true
+    },
+    {
+      "question": "The pricing pressure you mentioned, is this broad-based across clients? Or is this very client-specific or sector-specific? And what kind of incremental pricing assumptions are you baking in for the second half of the year?",
+      "answer": "Salil Parekh and Jayesh Sanghrajka noted that pricing pressure stems from clients demanding AI productivity benefits, with the lower end of guidance assuming deterioration and upper end assuming improvement.",
+      "asked_by": "Ankur Rudra from JPMorgan",
+      "evidence": "on the pricing, what we are seeing is that across the client base, there is demand or request requirement, which is focused on productivity benefits from the AI that are getting passed on.",
+      "verified": true
+    }
+  ],
+  "risks": [
+    {
+      "text": "Pricing pressure on the back of competitive intensity and higher ask on productivity.",
+      "evidence": "We have also seen pricing pressure on the back of competitive intensity and higher ask on productivity.",
+      "verified": true
+    },
+    {
+      "text": "Macro environment uncertainty including wars, interest rate increases, 10-year yield near 5%, and tariffs.",
+      "evidence": "The macro environment is also equally in a place where there is continuing different wars. There were some interest rate increases. There was also the 10-year yield, which is now neighbouring to 5%. And there is continuing element of tariffs",
+      "verified": true
+    },
+    {
+      "text": "US market softness and client-specific ramp-downs in Hi-Tech.",
+      "evidence": "The US has been softer over the last few quarters, and that is pretty much of the industry phenomena. And then there are nuances, like we said earlier, one of the sectors, which is Hi-Tech slowdown was from a specific client in the US",
+      "verified": true
+    },
+    {
+      "text": "AI productivity benefits impacting and squeezing other parts of traditional business.",
+      "evidence": "what you call the AI constraints or the AI productivity... is also impacting other parts of our business.",
+      "verified": true
+    },
+    {
+      "text": "Manufacturing facing near-term pressures including lower revenue from a large client.",
+      "evidence": "Manufacturing continues to face near-term pressures, including lower revenue from a large client.",
+      "verified": true
+    },
+    {
+      "text": "Macro uncertainty resulting in soft consumer demand and ramp-downs in Retail.",
+      "evidence": "subdued environment and macro uncertainty resulted in soft consumer demand, which has led to ramp-downs in some clients.",
+      "verified": true
+    }
+  ],
+  "tone": {
+    "label": "cautious",
+    "score": -0.2,
+    "rationale": "Management acknowledges softer volume growth, ongoing pricing pressure driven by competitive intensity, and a downward revision to full-year revenue growth guidance, despite strong areas in AI and large deals."
+  },
+  "grounding": {
+    "checked": 41,
+    "dropped": 0,
+    "flagged": 0,
+    "tldr_unsupported_numbers": {},
+    "chunks": 6,
+    "chunks_failed": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-11-28T03:29:22+00:00"
+}

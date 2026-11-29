@@ -1,0 +1,357 @@
+{
+  "id": 3,
+  "company": "Sun Pharmaceutical Industries Limited",
+  "scrip_code": "",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-11-04",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
+  "source_urls": [
+    "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf"
+  ],
+  "tldr": [
+    "Q2 FY27 sales grew 11.8% YoY to INR 1,61,000 million with an EBITDA margin of 29.3% and a net cash position of USD 3.3 billion.",
+    "India formulations expanded 17.3% YoY supported by 6% volume growth, significantly outperforming IPM volume growth of 1.6%.",
+    "US sales dropped 8.2% YoY to USD 455 million primarily due to lenalidomide price and volume erosion alongside a slowdown in Ilumya.",
+    "Management reaffirmed high single-digit top-line guidance for the full year and expects R&D spend to ramp up in H2 to meet the 6% to 7% target."
+  ],
+  "management_commentary": [
+    {
+      "text": "Gross margin increased largely due to an improved product mix and favorable foreign exchange movements.",
+      "evidence": "Gross margin was at 80.8% for the quarter, higher than the same period last year, largely on account of a better product mix and favorable currency tailwinds.",
+      "verified": true
+    },
+    {
+      "text": "Ilumya received approval in the US for treating adults with active psoriatic arthritis, broadening the portfolio with an HCP-administered IL-23 inhibitor.",
+      "evidence": "We are pleased to note that Ilumya is now approved in the US for the treatment of adults with active psoriatic arthritis. Introducing a health care provider-administered IL-23 inhibitor broadens our treatment portfolio",
+      "verified": true
+    },
+    {
+      "text": "Sun Pharma signed agreements with the US government to provide affordable medicines, delaying Section 232 tariffs for over two years.",
+      "evidence": "This agreement delays Section 232 tariffs on innovative products for over 2 years and exempts Sun Pharma from the GLOBE and GUARD Medicare models.",
+      "verified": true
+    },
+    {
+      "text": "India business growth is broad-based across all 12 major therapeutic areas, with 50% to 60% of growth driven by volume and new products, and the rest from pricing.",
+      "evidence": "all the therapy areas we are present, like there are 12 major therapeutic areas where we are present. We are doing well both in terms of performance on prescription as well as value.",
+      "verified": true
+    },
+    {
+      "text": "The company has voluntarily recalled 11 ophthalmology products and temporarily ceased manufacturing activities at its plant, keeping the Indian regulator informed.",
+      "evidence": "there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities, and we have kept the Indian regulator informed about it.",
+      "verified": true
+    },
+    {
+      "text": "Organon transaction-related costs will continue until day 1 and be reflected in exceptional expenses as normal.",
+      "evidence": "So the acquisition-relating cost will continue until day 1, and some of these could be backended, right? So as we close the transaction in Q4 of FY27",
+      "verified": true
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Company sticks to the high single digit top-line guidance given at the beginning of the year.",
+      "evidence": "Regarding the guidance, I think we'll stick to what guidance we have given at the beginning of the year.",
+      "verified": true
+    },
+    {
+      "text": "Management expects R&D spend to ramp up in H2 FY27 to catch up and meet overall full-year guidance of 6% to 7%.",
+      "evidence": "And our expectation is that as that ramps up, we should be able to meet the overall guidance that we've shared with people.",
+      "verified": true
+    },
+    {
+      "text": "The Organon acquisition is on track to close by early 2027 / Q4 of FY27.",
+      "evidence": "The Organon acquisition is subject to satisfaction of the remaining customary closing conditions and is on track to close by early 2027.",
+      "verified": true
+    },
+    {
+      "text": "The company guides for an overall R&D budget rather than detailing product- or market-specific R&D step-ups.",
+      "evidence": "You're asking for a level of detailing, which generally is not something that we share because we guide for an overall R&D budget.",
+      "verified": true
+    },
+    {
+      "text": "The company expects to close the Organon transaction in Q4 of FY27.",
+      "evidence": "So as we close the transaction in Q4 of FY27, we will have a full estimate in terms of the acquisitionrelated costs.",
+      "verified": true
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "India Formulations",
+      "notes": "Sales were INR 55,523 million, up 17.3%, representing 34.5% of consolidated sales; 15 new products launched.",
+      "evidence": "The sales of India formulations were INR55,523 million for the quarter, recording a growth of 17.3%. India sales accounted for 34.5% of total consolidated sales for the quarter.",
+      "verified": true
+    },
+    {
+      "segment": "US Business",
+      "notes": "Reported sales of USD 455 million, down 8.2% YoY due to lenalidomide erosion, representing 27% of consolidated sales; 5 generic products launched.",
+      "evidence": "Overall, the US business reported sales of USD455 million for the quarter, declining by 8.2%. This decline is largely due to lenalidomide erosion.",
+      "verified": true
+    },
+    {
+      "segment": "Global Innovative Medicines",
+      "notes": "Sales reached USD 356 million, up 6.9%, accounting for 21.1% of consolidated sales.",
+      "evidence": "In Q2 FY27, our Innovative Medicines sales were up 6.9% to reach USD356 million. The business accounted for 21.1% of Sun sales for the quarter.",
+      "verified": true
+    },
+    {
+      "segment": "Emerging Markets",
+      "notes": "Revenues reached USD 350 million, up 7.6% YoY (7.4% in constant currency), representing 20.7% of total revenue.",
+      "evidence": "Our formulation revenue in Emerging Markets were USD350 million, up by 7.6% over Q2 last year. The underlying growth in a constant currency term was 7.4%.",
+      "verified": true
+    },
+    {
+      "segment": "Rest of the World",
+      "notes": "Formulation revenues were USD 241 million, higher YoY, accounting for approximately 14.3% of consolidated revenue.",
+      "evidence": "Formulation revenues in Rest of the World for the quarter were USD241 million, higher than Q2 last year. Rest of the world markets accounted for approximately 14.3% of consolidated revenue.",
+      "verified": true
+    },
+    {
+      "segment": "US Generic Business",
+      "notes": "Quarter-on-quarter growth was driven by launching 5 new products.",
+      "evidence": "we launched 5 new products this quarter, which led to the growth.",
+      "verified": true
+    },
+    {
+      "segment": "India Business",
+      "notes": "Growing 6% in terms of volume compared to IPM volume growth of 1.6%.",
+      "evidence": "the IPM is growing by 1.6% in terms of volume, and we are growing by 6%.",
+      "verified": true
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Sales",
+      "value": "INR 1,61,000 million",
+      "context": "Q2 FY27, +11.8% YoY",
+      "evidence": "During the second quarter of FY27, sales were at INR1,61,000 million, registering a growth of 11.8% vis-a-vis Q2 FY26.",
+      "verified": true
+    },
+    {
+      "metric": "Gross margin",
+      "value": "80.8%",
+      "context": "Q2 FY27",
+      "evidence": "Gross margin was at 80.8% for the quarter, higher than the same period last year",
+      "verified": true
+    },
+    {
+      "metric": "EBITDA",
+      "value": "INR 47,439 million",
+      "context": "Q2 FY27, +4.8% YoY",
+      "evidence": "EBITDA for the quarter was INR47,439 million, an increase of 4.8% over Q2 last year.",
+      "verified": true
+    },
+    {
+      "metric": "EBITDA margin",
+      "value": "29.3%",
+      "context": "Q2 FY27",
+      "evidence": "EBITDA margins came in at 29.3%.",
+      "verified": true
+    },
+    {
+      "metric": "Forex gain",
+      "value": "INR 785 million",
+      "context": "Q2 FY27",
+      "evidence": "Forex gain for the quarter was INR785 million, which is lower than Q2 of last year.",
+      "verified": true
+    },
+    {
+      "metric": "Reported net profit after tax",
+      "value": "INR 19,885 million",
+      "context": "Q2 FY27",
+      "evidence": "Reported net profit after tax for Q2 FY27 was INR19,885 million",
+      "verified": true
+    },
+    {
+      "metric": "Adjusted net profit",
+      "value": "INR 31,620 million",
+      "context": "Q2 FY27",
+      "evidence": "while adjusted net profit for the quarter was INR31,620 million.",
+      "verified": true
+    },
+    {
+      "metric": "EPS",
+      "value": "INR 8.3 per share",
+      "context": "Q2 FY27",
+      "evidence": "EPS for the quarter was INR8.3 per share.",
+      "verified": true
+    },
+    {
+      "metric": "Effective tax rate",
+      "value": "28.3%",
+      "context": "Q2 FY27 vs 24.7% in Q2 FY26",
+      "evidence": "Effective tax rate for the quarter was 28.3% versus 24.7% in Q2 FY26.",
+      "verified": true
+    },
+    {
+      "metric": "Net cash",
+      "value": "USD 3.3 billion",
+      "context": "Consolidated balance sheet at end of Q2 FY27",
+      "evidence": "Balance sheet continues to be strong with a net cash of USD3.3 billion at the consolidated level.",
+      "verified": true
+    },
+    {
+      "metric": "H1 Sales",
+      "value": "INR 3,12,836 million",
+      "context": "H1 FY27, +11% YoY",
+      "evidence": "For the first half, sales were at INR3,12,836 million, registering a growth of 11% over the first half last year.",
+      "verified": true
+    },
+    {
+      "metric": "H1 Gross margin",
+      "value": "80.6%",
+      "context": "H1 FY27",
+      "evidence": "Gross margin was at 80.6% for the first half.",
+      "verified": true
+    },
+    {
+      "metric": "H1 EBITDA",
+      "value": "INR 91,616 million",
+      "context": "H1 FY27, +3.8% YoY",
+      "evidence": "EBITDA for the first half was INR91,616 million, registering a growth of 3.8% over the first half of last year.",
+      "verified": true
+    },
+    {
+      "metric": "H1 EBITDA margin",
+      "value": "29.1%",
+      "context": "H1 FY27",
+      "evidence": "EBITDA margin percentage was at 29.1%.",
+      "verified": true
+    },
+    {
+      "metric": "H1 Adjusted net profit",
+      "value": "INR 62,515 million",
+      "context": "H1 FY27",
+      "evidence": "Adjusted net profit for H1 was INR62,515 million.",
+      "verified": true
+    },
+    {
+      "metric": "Consolidated R&D spend",
+      "value": "INR 7,784 million",
+      "context": "Q2 FY27, 4.8% of sales",
+      "evidence": "Consolidated investments towards R&D for Q2 '27 stands at INR7,784 million or 4.8% of sales.",
+      "verified": true
+    },
+    {
+      "metric": "IPM volume growth",
+      "value": "1.6%",
+      "context": "based on AWACS number",
+      "evidence": "if you have seen AWACS number, the IPM is growing by 1.6% in terms of volume",
+      "verified": true
+    },
+    {
+      "metric": "Sun Pharma India volume growth",
+      "value": "6%",
+      "context": "current growth rate",
+      "evidence": "and we are growing by 6%.",
+      "verified": true
+    },
+    {
+      "metric": "Share of India business growth from volume plus new products",
+      "value": "50% to 60%",
+      "context": "current growth composition",
+      "evidence": "almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+      "verified": true
+    },
+    {
+      "metric": "Number of ophthalmology products voluntarily recalled",
+      "value": "11",
+      "context": "Assam plant cessation",
+      "evidence": "there are 11 ophthalmology products, which we have voluntarily recalled.",
+      "verified": true
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "First one on the slowdown in growth for Ilumya in US Rick, can you highlight what is driving that? And what kind of actions we have taken? And what's the time line in terms of the recovery in the growth?",
+      "answer": "Management identified a few key factors and put interventions in place; expects recovery to typical growth patterns over the next few quarters coupled with the psoriatic arthritis launch.",
+      "asked_by": "Dr. Kunal Dhamesha with Macquarie Capital",
+      "evidence": "We put key interventions in place already. And as I mentioned, those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+      "verified": true
+    },
+    {
+      "question": "Dilip sir, on the R&D, is it fair to assume you're hitting the 6% to 7% guidance for the full year for R&D spend when we mentioned the second half catch up?",
+      "answer": "Management expects R&D spend to ramp up in subsequent quarters to meet overall guidance.",
+      "asked_by": "Neha Manpuria with Bank of America",
+      "evidence": "So what I said is that we expect the R&D spend to significantly ramp up in the subsequent quarter. And our expectation is that as that ramps up, we should be able to meet the overall guidance",
+      "verified": true
+    },
+    {
+      "question": "Just a related question here. So what is the loss of exclusivity for Ilumya itself that we should be factoring in? Should it be 2030? Or would secondary protection sort of extend beyond that?",
+      "answer": "The loss of exclusivity is not expected in the foreseeable future.",
+      "asked_by": "Shashank Krishnakumar with Emkay Global",
+      "evidence": "It's not in the foreseeable future, Shashank.",
+      "verified": true
+    },
+    {
+      "question": "Was there any short-term opportunity that we benefited from? Or was it business as usual, if you will?",
+      "answer": "Growth was driven by launching 5 new products during the quarter.",
+      "asked_by": "Shashank Krishnakumar",
+      "evidence": "we launched 5 new products this quarter, which led to the growth.",
+      "verified": true
+    },
+    {
+      "question": "Can you share what should be our effective cost of borrowing? And what percentage of the acquisition cost would be attributable to goodwill?",
+      "answer": "Borrowing rate should be more or less in line with the weighted average cost of debt of Organon, and goodwill will be determined at the date of acquisition per accounting standards.",
+      "asked_by": "Vishal Manchanda with Systematix",
+      "evidence": "and I think the rate of borrowing should be more or less in line with the current borrowing cost of Organon. As far as your question on goodwill is concerned, I think this will go through the accounting standards",
+      "verified": true
+    },
+    {
+      "question": "Can you comment whether this is true and whether this would have any material adverse impact on our numbers?",
+      "answer": "The company cannot comment on media reports, but 11 ophthalmology products have been voluntarily recalled and temporary cessation of manufacturing was initiated while remedial action is taken.",
+      "asked_by": "Vishal Manchanda with Systematix",
+      "evidence": "what I can say is that there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities",
+      "verified": true
+    },
+    {
+      "question": "So like do we see any other exceptional expense coming from this acquisition in the coming quarter or not?",
+      "answer": "Acquisition-related costs will continue until day 1 and be recognized in exceptional expenses, which is normal for transactions of this size.",
+      "asked_by": "Juhi Kumari with Narnolia Financial Services Limited",
+      "evidence": "So the acquisition-relating cost will continue until day 1, and some of these could be backended, right? So as we close the transaction in Q4 of FY27, we will have a full estimate",
+      "verified": true
+    }
+  ],
+  "risks": [
+    {
+      "text": "Slowdown in the US Ilumya business due to a mix of market factors and execution.",
+      "evidence": "This quarter, we saw a slowdown in Ilumya business in the US driven by a mix of factors. This is a key reason behind slower growth in global innovative medicines.",
+      "verified": true
+    },
+    {
+      "text": "Decline in US generic sales driven by lenalidomide price and volume erosion.",
+      "evidence": "Overall, the US business reported sales of USD455 million for the quarter, declining by 8.2%. This decline is largely due to lenalidomide erosion.",
+      "verified": true
+    },
+    {
+      "text": "Exceptional provision expenses recognized for litigation settlements and Organon acquisition costs.",
+      "evidence": "Exceptional items for the second quarter includes provision towards a litigation settlement and on account of Organon-related acquisition costs.",
+      "verified": true
+    },
+    {
+      "text": "Temporary cessation of manufacturing activities and voluntary recall of 11 ophthalmology products.",
+      "evidence": "there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities",
+      "verified": true
+    },
+    {
+      "text": "Uncertainty related to R&D outcomes and whether clinical outcomes will achieve targeted commercial potential.",
+      "evidence": "So I think that is the uncertainty related to R&D because there is, let's say, theoretically, one potential of a product. Now how much of market share we can get is linked with what kind of final clinical outcome we will get.",
+      "verified": true
+    }
+  ],
+  "tone": {
+    "label": "positive",
+    "score": 0.25,
+    "rationale": "Strong domestic volume growth and a solid balance sheet support confidence despite lenalidomide erosion and temporary softness in Ilumya."
+  },
+  "grounding": {
+    "checked": 50,
+    "dropped": 0,
+    "flagged": 0,
+    "tldr_unsupported_numbers": {},
+    "chunks": 2,
+    "chunks_failed": 0
+  },
+  "model": "gemini-flash-latest",
+  "generated_at": "2026-11-28T03:24:21+00:00"
+}

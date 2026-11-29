@@ -1,0 +1,295 @@
+{
+  "id": 11,
+  "company": "HDFC Bank Limited",
+  "scrip_code": "",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-17",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf",
+  "source_urls": [
+    "https://nsearchives.nseindia.in/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf"
+  ],
+  "tldr": [
+    "Deposits grew 18.8% YoY and total AUM increased 15.3% YoY in Q2 FY27.",
+    "GNPA stood at 1.11% with low credit costs at 44 basis points and an ROA of 1.8%.",
+    "Management noted Q2 as the margin bottom, with an upward trajectory expected going forward.",
+    "Key risks include monsoon shortfalls, structural shifts in household savings, and proposed cuts in insurance commissions."
+  ],
+  "management_commentary": [
+    {
+      "text": "The GDP growth in Q2 FY27 has been better than anticipated and high performance indicators such as industrial production, strong e-way bill, cargo activity, credit growth reflects sustained momentum.",
+      "evidence": "The GDP growth in Q2 FY27 has been better than anticipated and high performance indicators such as industrial production, strong e-way bill, cargo activity, credit growth reflects sustained momentum.",
+      "verified": true
+    },
+    {
+      "text": "Deposits increased 18.8% year-on-year on a reported basis, including a 4 percentage point lift from special FCNR (B) window.",
+      "evidence": "Deposits increased 18.8% year-on-year on a reported basis, including a 4 percentage point lift from special FCNR (B) window.",
+      "verified": true
+    },
+    {
+      "text": "Total AUM grew 15.3% yearon-year, including a 1.9% impact of FCNR (B) leverage, with SME and retail assets leading the charge.",
+      "evidence": "Total AUM grew 15.3% yearon-year, including a 1.9% impact of FCNR (B) leverage, with SME and retail assets leading the charge.",
+      "verified": true
+    },
+    {
+      "text": "Typically, given that retail, most products are up to 4 years and therefore, about 20% to 30% of the book runs off every year, you are seeing the back book effect play itself out.",
+      "evidence": "about 20% to 30% of the book runs off every year, you are seeing the back book effect play itself out.",
+      "verified": true
+    },
+    {
+      "text": "Overall, at an aggregate level, we did have a deposit growth of Rs 1,57,000 crores, and we had a loan growth of Rs 1,58,000 crores in this quarter. So, the sources and uses are largely matched within the quarter.",
+      "evidence": "deposit growth of Rs 1,57,000 crores, and we had a loan growth of Rs 1,58,000 crores in this quarter.",
+      "verified": true
+    },
+    {
+      "text": "The floating rate book is approximately 70% of the total book.",
+      "evidence": "the floating rate book is approximately 70% of the total book.",
+      "verified": true
+    },
+    {
+      "text": "The proportion of our book that is priced to MCLR is minuscule, single digit.",
+      "evidence": "the proportion of our book that is priced to MCLR is minuscule, single digit.",
+      "verified": true
+    },
+    {
+      "text": "Branch-driven deposits is at about 80% or so of the total",
+      "evidence": "our total deposits, branch-driven deposits is at about 80% or so of the total",
+      "verified": true
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Going forward, across the next 2 quarters, you will see that change coming through as we also grow the volumes in retail and MSME.",
+      "evidence": "going forward, across the next 2 quarters, you will see that change coming through as we also grow the volumes in retail and MSME.",
+      "verified": true
+    },
+    {
+      "text": "The trajectory will be upward from the next quarter onwards.",
+      "evidence": "The trajectory will be upward from the next quarter onwards.",
+      "verified": true
+    },
+    {
+      "text": "We would like to operate between 110 and 120, which we have told you over last few years, somewhere probably in the middle, 115.",
+      "evidence": "we would like to operate between 110 and 120, which we have told you over last few years, somewhere probably in the middle, 115.",
+      "verified": true
+    },
+    {
+      "text": "We do operate, want to operate between 110 and 115.",
+      "evidence": "we do operate, want to operate between 110 and 115.",
+      "verified": true
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Retail CASA",
+      "notes": "Retail CASA growth was about 11.2% year-on-year compared to 9% a year ago.",
+      "evidence": "retail CASA growth was about 11.2% year-on-year compared to 9% a year ago",
+      "verified": true
+    },
+    {
+      "segment": "MSME and mid-market business",
+      "notes": "September'26 EOP loan growth has grown 23.5% year-on-year compared to 17% to 18% year-on-year growth levels seen in the last few quarters.",
+      "evidence": "September'26 EOP loan growth has grown 23.5% year-on-year compared to 17% to 18% year-on-year growth levels seen in the last few quarters.",
+      "verified": true
+    },
+    {
+      "segment": "Retail and MSME",
+      "notes": "Bank is coming back with more vigor on retail assets and MSME space, with certain consumer banking products offering higher yields.",
+      "evidence": "you will see us having certainly come back with more vigor on our retail assets and MSME space.",
+      "verified": true
+    },
+    {
+      "segment": "Wholesale / Corporate",
+      "notes": "Corporate growth versus peers was slightly calibrated in the quarter.",
+      "evidence": "corporate growth versus peers was slightly calibrated in this quarter itself.",
+      "verified": true
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Retail CASA growth",
+      "value": "11.2%",
+      "context": "year-on-year",
+      "evidence": "retail CASA growth was about 11.2% year-on-year",
+      "verified": true
+    },
+    {
+      "metric": "Total AUM growth",
+      "value": "15.3%",
+      "context": "year-on-year",
+      "evidence": "Total AUM grew 15.3% yearon-year",
+      "verified": true
+    },
+    {
+      "metric": "Retail disbursements",
+      "value": "Rs 90,000 crores",
+      "context": "Q2 FY27",
+      "evidence": "crossed Rs 90,000 crores during Q2 FY27",
+      "verified": true
+    },
+    {
+      "metric": "GNPA",
+      "value": "1.11%",
+      "context": "Q2 FY27",
+      "evidence": "GNPA at 1.11%",
+      "verified": true
+    },
+    {
+      "metric": "Credit costs",
+      "value": "44 bps",
+      "context": "Q2 FY27",
+      "evidence": "Credit costs remain low at 44 basis points",
+      "verified": true
+    },
+    {
+      "metric": "ROA",
+      "value": "1.8%",
+      "context": "Q2 FY27",
+      "evidence": "translated to ROA of 1.8%",
+      "verified": true
+    },
+    {
+      "metric": "Quarterly PAT growth",
+      "value": "12.7%",
+      "context": "excluding trading gains",
+      "evidence": "quarterly PAT of Rs 19.5 billion, which is a growth of 12.7% approximately if you exclude the trading gains.",
+      "verified": true
+    },
+    {
+      "metric": "Deposit growth",
+      "value": "Rs 1,57,000 crores",
+      "context": "this quarter",
+      "evidence": "we did have a deposit growth of Rs 1,57,000 crores",
+      "verified": true
+    },
+    {
+      "metric": "Loan growth",
+      "value": "Rs 1,58,000 crores",
+      "context": "this quarter",
+      "evidence": "we had a loan growth of Rs 1,58,000 crores in this quarter.",
+      "verified": true
+    },
+    {
+      "metric": "Floating rate book proportion",
+      "value": "70%",
+      "context": "total book",
+      "evidence": "the floating rate book is approximately 70% of the total book.",
+      "verified": true
+    },
+    {
+      "metric": "Repo rate change impact",
+      "value": "25 bps",
+      "context": "October",
+      "evidence": "the 25 basis points change that has happened in October should largely be factored in by December.",
+      "verified": true
+    },
+    {
+      "metric": "Cost to assets",
+      "value": "1.74, 1.73",
+      "context": "current",
+      "evidence": "our cost to assets is at about 1.74, 1.73 thereabouts",
+      "verified": true
+    },
+    {
+      "metric": "LCR ratio",
+      "value": "113%",
+      "context": "current",
+      "evidence": "now we're at 113%",
+      "verified": true
+    },
+    {
+      "metric": "Branch-driven deposits",
+      "value": "80%",
+      "context": "of the total deposits",
+      "evidence": "branch-driven deposits is at about 80% or so of the total",
+      "verified": true
+    },
+    {
+      "metric": "PSL achievement at aggregate level",
+      "value": "50%",
+      "context": "aggregate level",
+      "evidence": "our PSL achievement is at aggregate level, about 50% or so.",
+      "verified": true
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "What is ideally leading to the drop in margins (NIMs down to 3.32) and the sequential uptick in absolute interest expense / cost of funds?",
+      "answer": "Cost of funds remained flat quarter-to-quarter at about 4.4%, affected by the mix of FCNR deposits, while corporate bank grew 2.8% sequentially.",
+      "asked_by": "Kunal Shah from Citi",
+      "evidence": "One is, coming on the interest expense side, you'll see that our cost of funds is flat quarter-to-quarter, at about 4.4% last quarter to this quarter.",
+      "verified": true
+    },
+    {
+      "question": "Why is our margin decline similar to what other players are, why we are not outperforming even on a low base?",
+      "answer": "Explained that back book effect in retail (20%-30% runoff per year) is playing out, but the change will be visible over the next 2 quarters.",
+      "asked_by": "Kunal Shah",
+      "evidence": "you will see a change because there is a large amount of the back book which comes into play in retail.",
+      "verified": true
+    },
+    {
+      "question": "How are you deploying the FCNR funds? How much will be used to retire wholesale borrowings? At what incremental yields are you able to lend or invest?",
+      "answer": "Sources and uses are largely matched within the quarter with deposit growth of Rs 1,57,000 crores and loan growth of Rs 1,58,000 crores; deployment is done to secure ANBC benefits for PSL purposes.",
+      "asked_by": "Rikin Shah from IIFL Capital",
+      "evidence": "overall, at an aggregate level, we did have a deposit growth of Rs 1,57,000 crores, and we had a loan growth of Rs 1,58,000 crores in this quarter.",
+      "verified": true
+    },
+    {
+      "question": "How do you think the margins move in the next quarter with full-quarter FCNR impact and repo rate increase pass-through?",
+      "answer": "Net of impacts, margins are expected to be neutral to positive going forward, with Q2 being the bottom and trajectory upward from next quarter.",
+      "asked_by": "Rikin Shah from IIFL Capital",
+      "evidence": "Net of that, we still think that there can be neutral to positive on the margin as we go forward... The trajectory will be upward from the next quarter onwards.",
+      "verified": true
+    },
+    {
+      "question": "Will LCR at 113% become a constraint on incremental loan growth if deposit mobilization remains weak? Why is HDFC Bank active in the CD market post FCNR? Any analysis on draft insurance norms impact on bancassurance income? What is being done to address widening shortfall on SMF side for PSL?",
+      "answer": "Srinivasan Vaidyanathan responded that they want to operate LCR between 110 and 120 (middle 115), and maintaining around that level is important for growth. CD issuances are part of managing outflows and market opportunities. On draft insurance norms, the commission cut is high, but factors like persistency, lower cost of insurance driving volume, and cost structures will be worked on. On PSL, aggregate achievement is ~50%, but small and marginal farmer category is scarce and costly, and they are buying whatever is available.",
+      "asked_by": "Ankit Bihani",
+      "evidence": "So first is the LCR question. Yes, we would like to operate between 110 and 120...",
+      "verified": true
+    }
+  ],
+  "risks": [
+    {
+      "text": "Shortfall in monsoon and non-uniform rainfall across peninsula and Northern India.",
+      "evidence": "we've had a shortfall in the monsoon, which has been also not very uniform given the peninsula as well as Northern India.",
+      "verified": true
+    },
+    {
+      "text": "Full-quarter impact of FCNR will act as a headwind to offset tailwinds from repo rate changes.",
+      "evidence": "The full-quarter impact of the FCNR will be a headwind that will offset.",
+      "verified": true
+    },
+    {
+      "text": "Incremental accretion to low-cost current and savings accounts in the system is becoming smaller due to structural shift in household savings behavior.",
+      "evidence": "incremental accretion to low-cost current and savings accounts in the system is becoming smaller and smaller due to the fact that there is a structural shift that is happening in the household savings behavior.",
+      "verified": true
+    },
+    {
+      "text": "Draft insurance policy cut down in commission rates is quite high and has a pretty high impact in its current form.",
+      "evidence": "the cut down in the commission rates is quite high... in its current form, when you look at only the commission, it is pretty strong, pretty high impact.",
+      "verified": true
+    },
+    {
+      "text": "Small and marginal farmer PSL shortfall is scarce and cost is high.",
+      "evidence": "The small and marginal farmer, to the extent it's available, we are there to take... It's very scarce. So, it's not available. The cost is high, right?",
+      "verified": true
+    }
+  ],
+  "tone": {
+    "label": "neutral",
+    "score": 0.2,
+    "rationale": "Management expressed confidence in business momentum and upcoming margin improvements while acknowledging macroeconomic and regulatory headwinds."
+  },
+  "grounding": {
+    "checked": 41,
+    "dropped": 0,
+    "flagged": 0,
+    "tldr_unsupported_numbers": {},
+    "chunks": 3,
+    "chunks_failed": 0
+  },
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-11-28T03:30:01+00:00"
+}
